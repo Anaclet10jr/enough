@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button type="button" id="btn">Click me to see the current time</button>
+    <p id="manzi">status</p>
+
+    <button type="button" id="kevin">Click me to see the date</button>
+    <p id="kbz"></p>
+
+    <button type="button" id="adeline">Adeline is An Expert</button>
+    <p id="clever"></p>
+
+
+
+
+
+    <script>
+        document.getElementById("btn").addEventListener("click",function(){
+            document.getElementById("manzi").innerHTML="Successfully";
+            document.getElementById("manzi").style.color="red"
+
+        });
+
+        document.getElementById("kevin").addEventListener("click",function(){
+            document.getElementById("kbz").innerHTML=Date();
+            document.getElementById("kbz").style.color="green";
+        });
+
+        document.getElementById("adeline").addEventListener("mouseover",function(){
+            document.getElementById("clever").innerHTML="Yes that's true";
+            document.getElementById("clever").style.color="green";
+        });
+        document.getElementById("adeline").addEventListener("mouseout",function(){
+            document.getElementById("clever").innerHTML="";
+        });
+       
+    </script>
+</body>
+</html>

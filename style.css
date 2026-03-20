@@ -1,0 +1,22 @@
+body{
+    font-family: Arial;
+    margin:40px;
+  
+}
+
+
+button{
+    padding:10px;
+    margin:5px;
+}
+
+input{
+    padding:8px;
+    margin:5px;
+}
+
+.completed{
+    text-decoration: line-through;
+    color: gray;
+}
+
